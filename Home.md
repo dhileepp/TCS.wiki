@@ -1,8 +1,6 @@
 Git Info:
----------
 
 Installing Git using Yum 
-------------------------
 
 [root@irontux ~]# yum install git -y
 
@@ -16,7 +14,6 @@ Dependency Package:
 git version 1.8.3.1
 
 Configuring Git: 
-----------------
 
 [root@irontux ~]# git config --global user.name "root"
 [root@irontux ~]# git config --global user.email "root@localhost"
@@ -56,7 +53,6 @@ user.email=root@localhost
 system.name=My GIT repo
 
 Git Options
-------------
 
 [root@irontux ~]# git --help
 usage: git [--version] [--help] [-c name=value]
@@ -93,7 +89,6 @@ concept guides. See 'git help <command>' or 'git help <concept>'
 to read about a specific subcommand or concept.
 
 Creating Repo:
--------------
 
 [root@irontux ~]# mkdir gittest
 [root@irontux ~]# cd gittest/
@@ -122,10 +117,9 @@ drwxr-xr-x. 4 root root  31 Oct 14 21:23 refs
 [root@irontux .git]#
 
 [root@irontux gittest]# git status
-# On branch master
-#
-# Initial commit
-#
+On branch master
+
+Initial commit
 nothing to commit (create/copy files and use "git add" to track)
 [root@irontux gittest]#
 
@@ -161,7 +155,6 @@ nothing added to commit but untracked files present (use "git add" to track)
 [root@irontux gittest]#
 
 Testing Remove options in GIT:
------------------------------
 
 [root@irontux ~]# mkdir source
 [root@irontux ~]# cd source/
